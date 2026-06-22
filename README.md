@@ -78,7 +78,7 @@ cp .env-example .env
 Then open `.env` and fill in:
 
 ```env
-DISCORD_TOKEN=your_bot_token_here
+TOKEN=your_bot_token_here
 API_BASE=http://localhost:8080
 ```
 
