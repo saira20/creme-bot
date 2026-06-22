@@ -69,6 +69,20 @@ python bot.py
 
 ## ⚙️ Configuration
 
+Copy the example env file and fill in your values:
+
+```bash
+cp .env-example .env
+```
+
+Then open `.env` and fill in:
+
+```env
+DISCORD_TOKEN=your_bot_token_here
+API_BASE=http://localhost:8080
+```
+
+
 In `bot.py`, the `COMMANDS` dict maps Discord commands to API endpoints. Adding a new one is a single line:
 
 ```python
